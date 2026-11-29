@@ -1,0 +1,76 @@
+
+[
+  {
+    "id": "energy_kwh",
+    "title": "Understanding electricity units",
+    "content": "Electricity consumption is commonly measured in kilowatt-hours (kWh). One unit of electricity equals one kWh. Energy consumption can be estimated by multiplying appliance power in kilowatts by the number of hours it operates. For example, a 1000 watt appliance running for 2 hours consumes approximately 2 kWh.",
+    "source": "WattWise Energy Basics"
+  },
+  {
+    "id": "power_vs_energy",
+    "title": "Difference between power and energy",
+    "content": "Power is the rate at which an appliance uses electricity and is measured in watts or kilowatts. Energy is the total electricity consumed over time and is measured in kWh. A higher wattage appliance does not necessarily consume more energy if it operates for a shorter duration.",
+    "source": "WattWise Energy Basics"
+  },
+  {
+    "id": "monthly_consumption",
+    "title": "Calculating monthly electricity consumption",
+    "content": "Monthly electricity consumption can be calculated by multiplying daily energy consumption by the number of operating days. For an appliance, estimated daily kWh equals rated power in watts multiplied by daily operating hours and quantity, divided by 1000. Monthly kWh equals daily kWh multiplied by operating days per month.",
+    "source": "WattWise Calculation Guide"
+  },
+  {
+    "id": "electricity_bill",
+    "title": "Understanding electricity bills",
+    "content": "An estimated electricity cost can be calculated by multiplying energy consumption in kWh by the applicable tariff per unit. Actual electricity bills may also include fixed charges, taxes, duties, adjustments and other fees. Therefore, a simple kWh multiplied by tariff calculation is an estimate and may not equal the final bill.",
+    "source": "WattWise Calculation Guide"
+  },
+  {
+    "id": "smart_meter",
+    "title": "How smart electricity meters work",
+    "content": "Smart electricity meters digitally measure electricity consumption and can provide readings at regular intervals. Depending on the meter and utility data service, readings may be available at daily, hourly or shorter intervals. Smart meter data helps households understand consumption patterns, monitor usage and identify periods of higher electricity demand.",
+    "source": "WattWise Smart Meter Guide"
+  },
+  {
+    "id": "reduce_consumption",
+    "title": "Practical ways to reduce electricity consumption",
+    "content": "Households can reduce electricity consumption by switching off unused appliances, avoiding unnecessary standby power, using energy-efficient appliances, selecting suitable temperature settings for cooling devices, maintaining appliances and making better use of natural lighting. Savings depend on existing usage patterns and appliance efficiency.",
+    "source": "WattWise Energy Saving Guide"
+  },
+  {
+    "id": "air_conditioner",
+    "title": "Air conditioner energy saving",
+    "content": "Air conditioners can consume significant electricity, especially when operated for long periods. Keeping filters clean, closing doors and windows, reducing unnecessary cooling and selecting a comfortable temperature can help improve efficiency. Actual consumption depends on AC capacity, efficiency, room conditions, outdoor temperature and usage duration.",
+    "source": "WattWise Energy Saving Guide"
+  },
+  {
+    "id": "monthly_budget",
+    "title": "Managing a monthly electricity limit",
+    "content": "A household can set a monthly electricity consumption target in kWh. Remaining units are calculated by subtracting recorded monthly consumption from the monthly target. A simple daily allowance can be estimated by dividing remaining units by the number of days left in the month. This allowance should be recalculated as new readings arrive.",
+    "source": "WattWise Budget Guide"
+  },
+  {
+    "id": "peak_usage",
+    "title": "Understanding high consumption periods",
+    "content": "Electricity usage may increase during periods when several high-power appliances operate simultaneously or when cooling and heating devices run for longer durations. Reviewing hourly or interval-based readings can help identify periods of higher demand. A high-consumption period does not by itself identify which appliance caused the increase.",
+    "source": "WattWise Usage Analysis Guide"
+  },
+  {
+    "id": "appliance_estimates",
+    "title": "Understanding appliance-level estimates",
+    "content": "Appliance-level consumption estimates are calculated using rated power, operating hours, quantity and operating days. These estimates are not direct measurements from individual appliances. A household smart meter generally measures total household electricity consumption, so appliance-level estimates should be clearly distinguished from actual meter readings.",
+    "source": "WattWise Appliance Guide"
+  },
+  {
+    "id": "meter_reading",
+    "title": "Understanding meter readings",
+    "content": "Meter readings represent electricity consumption recorded by the meter for a specified time interval or period. Daily readings and hourly readings represent different time resolutions and should not be added together when they describe overlapping consumption periods. Missing readings should not automatically be treated as zero consumption.",
+    "source": "WattWise Meter Data Guide"
+  },
+  {
+    "id": "energy_forecast",
+    "title": "Understanding electricity consumption forecasts",
+    "content": "Electricity consumption forecasting uses historical consumption patterns to estimate future usage. Forecasts are predictions, not actual meter readings or guaranteed outcomes. Forecast reliability depends on the amount, quality and consistency of historical data and changes in household behaviour.",
+    "source": "WattWise Forecast Guide"
+  }
+]
+
